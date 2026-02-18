@@ -1,0 +1,123 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 4269 >>
+stream
+0.008 0.161 0.286 rg
+0 706 612 86 re f
+0.988 0.435 0.157 rg
+0 702 612 4 re f
+0.90 0.91 0.93 RG
+56 60 m 556 60 l S
+BT /F2 12 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.0 737.0 Tm (Boston Solar Questionnaire - Website Team Handoff) Tj ET
+BT /F2 24 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 700.0 Tm (Website Handoff Spec) Tj ET
+BT /F1 12 Tf 0.380 0.410 0.460 rg 1 0 0 1 56.0 670.0 Tm (Solar Consultation Questionnaire | Boston Solar) Tj ET
+0.988 0.435 0.157 rg
+56 646 220 3 re f
+BT /F2 15 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 620.0 Tm (1\) Deliverable Summary) Tj ET
+0.90 0.91 0.93 RG
+56 608 m 556 608 l S
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 590.0 Tm (- This project is a Next.js + TypeScript questionnaire frontend \(not static HTML) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 575.1 Tm (  files\).) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 558.3 Tm (- Current submit behavior is placeholder-only: console log + success UI, with no) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 543.4 Tm (  production routing yet.) Tj ET
+BT /F2 15 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 526.6 Tm (2\) Recommended Deployment Path) Tj ET
+0.90 0.91 0.93 RG
+56 514.5999999999999 m 556 514.5999999999999 l S
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 496.6 Tm (- Preferred: deploy this app as a standalone Next.js deployment and link to it from) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 481.7 Tm (  outreach emails.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 464.9 Tm (- If the main site is not React/Next.js \(for example Wix/Squarespace\), host this on a) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 450.0 Tm (  subdomain.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 433.2 Tm (- If the existing website is already Next.js, the team can integrate this directly as) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 418.3 Tm (  a route.) Tj ET
+BT /F2 15 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 401.5 Tm (3\) Required Production Wiring) Tj ET
+0.90 0.91 0.93 RG
+56 389.4999999999998 m 556 389.4999999999998 l S
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 371.5 Tm (To launch safely, website team must add backend/API routing for submission destination.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 352.6 Tm (- Create POST endpoint \(example: /api/solar-consultation\).) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 335.8 Tm (- Validate payload server-side.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 318.9 Tm (- Send data to CRM/database/workflow destination.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 302.1 Tm (- Trigger internal notification email.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 285.2 Tm (- Return success/failure response consumed by frontend.) Tj ET
+BT /F2 15 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 268.4 Tm (4\) Environment / Security) Tj ET
+0.90 0.91 0.93 RG
+56 256.39999999999964 m 556 256.39999999999964 l S
+BT /F2 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 238.4 Tm (Google key:) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 176.0 238.4 Tm (NEXT_PUBLIC_GOOGLE_MAPS_API_KEY) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 223.0 Tm (- Restrict API key by domain and required APIs only \(Maps JavaScript + Places\).) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 206.1 Tm (- No calendar integration should be introduced.) Tj ET
+BT /F2 15 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 189.3 Tm (5\) Submission Payload \(Key Fields\)) Tj ET
+0.90 0.91 0.93 RG
+56 177.29999999999964 m 556 177.29999999999964 l S
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 159.3 Tm (The frontend submits all answers including address mode, usage changes, finance) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 144.4 Tm (selections, and preferred meeting windows.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 125.6 Tm (- Contact / property: addressMode, streetAddress fields, phone, ownsProperty.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 108.7 Tm (- Energy profile: averageMonthlyBill, usageChanges, usageChangesOther.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 91.9 Tm (- Commercial preference: financePreference with Not sure treated as exclusive.) Tj ET
+BT /F1 10 Tf 0.380 0.410 0.460 rg 1 0 0 1 556.0 40.0 Tm (Page 1) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 1933 >>
+stream
+0.008 0.161 0.286 rg
+0 706 612 86 re f
+0.988 0.435 0.157 rg
+0 702 612 4 re f
+0.90 0.91 0.93 RG
+56 60 m 556 60 l S
+BT /F2 12 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.0 737.0 Tm (Boston Solar Questionnaire - Website Team Handoff) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 700.0 Tm (- Attribution + scheduling: hearAboutUs, referral/other details, bestDays,) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 685.1 Tm (  bestTimeWindow.) Tj ET
+BT /F2 15 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 668.3 Tm (6\) QA Checklist Before Launch) Tj ET
+0.90 0.91 0.93 RG
+56 656.3 m 556 656.3 l S
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 638.3 Tm (- Mobile QA at 360-430 px widths with real device testing.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 621.4 Tm (- Validation confirms required fields and blocks invalid progression/submission.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 604.6 Tm (- Step 9 Other value persists and appears in review/submit payload.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 587.7 Tm (- Submission creates a real record in destination system.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 570.9 Tm (- Internal notification delivery verified.) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 554.0 Tm (- Email campaign link opens this page directly.) Tj ET
+BT /F2 15 Tf 0.008 0.161 0.286 rg 1 0 0 1 56.0 537.2 Tm (7\) What Website Team Should Do) Tj ET
+0.90 0.91 0.93 RG
+56 525.1999999999998 m 556 525.1999999999998 l S
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 507.2 Tm (Use this project as the frontend source of truth. Keep the UX as implemented. Primary) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 492.3 Tm (implementation task is backend/API integration for production submission routing and) Tj ET
+BT /F1 11 Tf 0.090 0.100 0.120 rg 1 0 0 1 56.0 477.5 Tm (storage.) Tj ET
+BT /F1 10 Tf 0.380 0.410 0.460 rg 1 0 0 1 556.0 40.0 Tm (Page 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000004481 00000 n 
+0000004617 00000 n 
+0000006602 00000 n 
+0000006738 00000 n 
+0000006801 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+6850
+%%EOF

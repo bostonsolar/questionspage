@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #0d1117;
+  --surface: #ffffff;
+  --surface-soft: #f7f8fa;
+  --border: #e5e7eb;
+  --muted: #6b7280;
+  --brand-orange: #fc6f28;
+  --brand-navy: #022949;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 10% -20%, rgba(2, 41, 73, 0.08), transparent 35%),
+    radial-gradient(circle at 90% 0%, rgba(252, 111, 40, 0.08), transparent 30%),
+    var(--background);
+  color: var(--foreground);
+  font-family: "Avenir Next", "SF Pro Text", "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pt-safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.pb-safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheet-up 180ms ease-out;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}

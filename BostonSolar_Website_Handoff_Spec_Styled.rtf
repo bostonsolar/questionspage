@@ -1,0 +1,70 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Helvetica;}{\f1 Helvetica-Bold;}}
+{\colortbl;\red2\green41\blue73;\red252\green111\blue40;\red35\green35\blue35;\red102\green112\blue122;\red246\green247\blue250;}
+\paperw12240\paperh15840\margl900\margr900\margt900\margb900
+
+\pard\qc\cf1\f1\fs52 Boston Solar\line Solar Consultation Questionnaire\par
+\pard\qc\cf2\f1\fs22 Website Team Handoff Spec\par
+\pard\qc\cf4\f0\fs20 Version 1.0\tab February 18, 2026\par
+
+\pard\sb220\sa220\cb5\brdrs\brdrw15\brdrcf2\li200\ri200\f0\fs22\cf3
+This document explains exactly what your website team needs to launch the questionnaire safely in production.\line
+Frontend UX is complete. Submission routing to your real system still needs to be connected.\par
+\pard\cb0
+
+\pard\sb180\sa90\cf1\f1\fs30 1) What This Package Is\par
+\pard\li260\sa50\cf3\f0\fs23 - A complete Next.js + TypeScript frontend for the questionnaire\par
+\pard\li260\sa50\cf3\f0\fs23 - Mobile-first UX, validation, autosave, review, and confirmation flow\par
+\pard\li260\sa120\cf3\f0\fs23 - Not a static HTML-only drop-in\par
+
+\pard\sb120\sa90\cf1\f1\fs30 2) Current Status (Important)\par
+\pard\li260\sa50\cf3\f0\fs23 - Submit currently logs payload in the browser and shows a success toast\par
+\pard\li260\sa50\cf3\f0\fs23 - No production destination is configured yet\par
+\pard\li260\sa120\cf3\f0\fs23 - Browser autosave uses localStorage only\par
+
+\pard\sb120\sa90\cf1\f1\fs30 3) Recommended Deployment Options\par
+\pard\li260\sa50\cf3\f0\fs23 1. Best option: Deploy as a standalone Next.js app (example: quote.bostonsolar.us)\par
+\pard\li260\sa50\cf3\f0\fs23 2. If existing site is Next.js/React: integrate this as a route/page\par
+\pard\li260\sa120\cf3\f0\fs23 3. If existing site is Wix/Squarespace/etc: keep this separately hosted and link to it\par
+
+\pard\sb120\sa90\cf1\f1\fs30 4) Required Production Wiring\par
+\pard\li260\sa50\cf3\f0\fs23 Website team should add a backend endpoint, then connect to your destination system:\par
+\pard\li420\sa40\cf3\f0\fs23 - POST /api/solar-consultation (or equivalent)\par
+\pard\li420\sa40\cf3\f0\fs23 - Server-side payload validation\par
+\pard\li420\sa40\cf3\f0\fs23 - Store in CRM/database/workflow platform\par
+\pard\li420\sa40\cf3\f0\fs23 - Send internal sales notification email\par
+\pard\li420\sa120\cf3\f0\fs23 - Return success/error response to frontend\par
+
+\pard\sb120\sa90\cf1\f1\fs30 5) Environment Configuration\par
+\pard\li260\sa50\cf3\f0\fs23 - NEXT_PUBLIC_GOOGLE_MAPS_API_KEY is needed for Step 1 autocomplete\par
+\pard\li260\sa50\cf3\f0\fs23 - Restrict API key by domain and API scope (Maps JavaScript + Places)\par
+\pard\li260\sa120\cf3\f0\fs23 - Keep calendar integrations disabled (per requirements)\par
+
+\pard\page
+
+\pard\qc\cf1\f1\fs34 Implementation Checklist\par
+\pard\qc\cf4\f0\fs20 Quick launch path for engineering + QA\par
+
+\pard\sb180\sa90\cf1\f1\fs30 6) Backend Acceptance Criteria\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Valid POST endpoint is live\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Submission payload is validated server-side\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Data is stored in destination system\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Internal notification email is triggered\par
+\pard\li260\sa120\cf3\f0\fs23 [ ] Frontend receives and handles success/failure response\par
+
+\pard\sb120\sa90\cf1\f1\fs30 7) QA / UAT Checklist\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Mobile tested at 360-430px widths\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Required field validation blocks invalid progression/submission\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Step 9 \"Other\" field appears in review + submitted payload\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Step 10 \"Not sure\" remains exclusive\par
+\pard\li260\sa45\cf3\f0\fs23 [ ] Email links open this questionnaire directly\par
+\pard\li260\sa120\cf3\f0\fs23 [ ] No calendar/booking UI appears anywhere\par
+
+\pard\sb120\sa90\cf1\f1\fs30 8) Final Instruction To Website Team\par
+\pard\li260\sa50\cf3\f0\fs23 Use this project as the frontend source of truth.\par
+\pard\li260\sa50\cf3\f0\fs23 Keep the current UX and question flow intact.\par
+\pard\li260\sa50\cf3\f0\fs23 Implement backend/API submission routing and destination integration.\par
+\pard\li260\sa120\cf3\f0\fs23 Do not ship to production until backend + QA checklist items are complete.\par
+
+\pard\sb200\qc\cf4\f0\fs19 Prepared for Boston Solar internal handoff\par
+}
